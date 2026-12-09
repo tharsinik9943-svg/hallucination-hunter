@@ -1,0 +1,5 @@
+[
+  "tests/test_verifier.py::test_extract_claims_splits_sentences",
+  "tests/test_verifier.py::test_no_evidence_returns_insufficient",
+  "tests/test_verifier.py::test_overlap_score"
+]
