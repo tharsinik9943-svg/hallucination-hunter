@@ -63,14 +63,7 @@ Evidence-Based Explanation
 
 ## 🛠️ Tech Stack
 
-Category	                  Technology
-Programming Language	      Python, JavaScript
-Frontend	                  React.js, HTML, CSS
-Backend	                      Python FastAPI
-AI / LLM	                  Rule-Based Claim Verification (Prototype)
-Evidence Retrieval	          Keyword-Based Evidence Matching
-Database	                  JSON-Based Local Evidence Storage
-Tools	                      Git, GitHub, VS Code, Vite
+Python, JavaScript,React.js, HTML, CSS,Keyword-Based Evidence Matching,JSON-Based Local Evidence Storage,Git, GitHub, VS Code, Vite
 
 ## 📂 Repository Structure
 
